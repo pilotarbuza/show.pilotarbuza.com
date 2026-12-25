@@ -4,3 +4,4 @@
 *.npy binary
 *.js -text
 film/** -diff
+render3d/blend/* binary
