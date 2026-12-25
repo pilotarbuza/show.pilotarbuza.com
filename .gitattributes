@@ -1,0 +1,6 @@
+*.mp4 binary
+*.wav binary
+*.npz binary
+*.npy binary
+*.js -text
+film/** -diff
