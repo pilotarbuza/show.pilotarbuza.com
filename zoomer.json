@@ -1,0 +1,22 @@
+[
+[
+"<form class=\"pw\"><input type=\"text\" placeholder=\"\\u041F\\u0430\\u0440\\u043E\\u043B\\u044C\" aria-label=\"\\u041F\\u0430\\u0440\\u043E\\u043B\\u044C \\u0441 \\u043F\\u0440\\u0435\\u0434\\u044B\\u0434\\u0443\\u0449\\u0435\\u0433\\u043E \\u0437\\u0430\\u0434\\u0430\\u043D\\u0438\\u044F\" autocomplete=\"off\" autocapitalize=\"characters\" autocorrect=\"off\" spellcheck=\"false\" enterkeyhint=\"go\" maxlength=\"40\"><button class=\"btn\">\\u041D\\u0430\\u0447\\u0430\\u0442\\u044C</button><div class=\"er\" role=\"alert\"></div></form>",
+"<div class=\"pw\"><button class=\"btn\">\\u041D\\u0430\\u0447\\u0430\\u0442\\u044C</button></div>"
+],
+[
+"let i=async u=>{jt(),yo(),await T.to(t,",
+"let $g=0,i=async u=>{if($g)return;$g=1,jt(),yo(),await T.to(t,"
+],
+[
+"let r=D(\"input\",t),s=D(\".er\",t),a=u=>u.toUpperCase().replace(/\u0401/g,\"\\u0415\").replace(/[^A-Z\u0410-\u042f0-9]/g,\"\"),o=0,l=0;matchMedia(\"(hover:hover)\").matches&&setTimeout(()=>r.focus({preventScroll:!0}),1300),r.addEventListener(\"input\",()=>{s.textContent=\"\",e.e.classList.remove(\"sad\")}),D(\"form\",t).addEventListener(\"submit\",u=>{if(u.preventDefault(),l)return;if(jt(),a(r.value)===a(I.password))return l=1,r.blur(),J(\"good\"),Je(0),Br(18,C.w*(C.wide?.7:.5),C.h),i(0);let c=a(r.value);s.textContent=c?/[A-Z]/.test(c)&&!/[A-Z]/.test(a(I.password))?\"\\u041D\\u0435 \\u0442\\u043E\\u0442 \\u043F\\u0430\\u0440\\u043E\\u043B\\u044C. \\u041F\\u0440\\u043E\\u0432\\u0435\\u0440\\u044C \\u0440\\u0430\\u0441\\u043A\\u043B\\u0430\\u0434\\u043A\\u0443.\":\"\\u041D\\u0435 \\u0442\\u043E\\u0442 \\u043F\\u0430\\u0440\\u043E\\u043B\\u044C.\":\"\\u0412\\u0432\\u0435\\u0434\\u0438 \\u043F\\u0430\\u0440\\u043E\\u043B\\u044C \\u0441 \\u043F\\u0440\\u0435\\u0434\\u044B\\u0434\\u0443\\u0449\\u0435\\u0433\\u043E \\u0437\\u0430\\u0434\\u0430\\u043D\\u0438\\u044F.\",J(\"bad\"),e.e.classList.add(\"sad\"),clearTimeout(o),o=setTimeout(()=>e.e.classList.remove(\"sad\"),1800),T.fromTo(r,{x:-9},{x:0,duration:.5,ease:\"elastic.out(1.6,.22)\"}),T.fromTo(e.e,{x:-14},{x:0,duration:.6,ease:\"elastic.out(1.6,.25)\"})})}async function ps()",
+"Ct(D(\".btn\",t),()=>{J(\"good\"),Je(0),Br(18,C.w*(C.wide?.7:.5),C.h),i(0)})}async function ps()"
+],
+[
+"intro:4.5,password:\"\\u041A\\u0420\\u0418\\u041D\\u0416\",title:",
+"intro:4.5,password:\"\",title:"
+],
+[
+"\u0432\u0445\u043e\u0434 \u043f\u043e \u043f\u0430\u0440\u043e\u043b\u044e, \u043a\u043b\u0438\u043f\u044b \u0446\u0435\u043b\u0438\u043a\u043e\u043c",
+"\u043a\u043b\u0438\u043f\u044b \u0446\u0435\u043b\u0438\u043a\u043e\u043c"
+]
+]
